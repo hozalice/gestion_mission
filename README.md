@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+# 🗺️ Système de Gestion des Missions Topographiques
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Application web moderne pour la gestion des missions, du personnel et des équipements dans une entreprise de topographie.
 
-## Available Scripts
+## 🚀 Fonctionnalités
 
-In the project directory, you can run:
+### ✅ Implémentées
+- **Authentification** - Système de connexion sécurisé
+- **Dashboard** - Vue d'ensemble avec statistiques en temps réel
+- **Gestion Personnel** - Liste complète avec recherche, filtres et pagination
+- **Navigation professionnelle** - Sidebar avec menus déroulants
+- **Routing React Router** - Navigation avec URLs réelles
+- **Interface responsive** - Adaptée mobile, tablette et desktop
+- **Icônes professionnelles** - React Icons pour une apparence moderne
 
-### `npm start`
+### 🔄 En développement
+- Ajouter Personnel
+- Gestion des Congés
+- Liste des Équipes
+- Gestion des Missions
+- Planning des interventions
+- Système de Localisation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Technologies utilisées
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React 18** - Framework frontend
+- **React Router DOM** - Navigation et routing
+- **React Icons** - Icônes professionnelles
+- **CSS3** - Styling moderne avec gradients et animations
+- **JavaScript ES6+** - Logique applicative
 
-### `npm test`
+## 📋 Prérequis
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Node.js (version 14 ou supérieure)
+- npm ou yarn
 
-### `npm run build`
+## 🚀 Installation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. **Cloner le repository**
+```bash
+git clone [URL_DU_REPOSITORY]
+cd gestion_mission
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. **Installer les dépendances**
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. **Démarrer l'application**
+```bash
+npm start
+```
 
-### `npm run eject`
+L'application sera accessible sur [http://localhost:3000](http://localhost:3000)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📁 Structure du projet
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/
+│   ├── css/                 # Styles CSS
+│   ├── Dashboard.js         # Page d'accueil
+│   ├── Header.js           # En-tête de l'application
+│   ├── Layout.js           # Layout principal avec sidebar
+│   ├── login.js            # Page de connexion
+│   ├── PersonnelList.js    # Gestion du personnel
+│   └── Sidebar.js          # Navigation latérale
+├── assets/                 # Images et ressources
+├── App.js                  # Composant racine
+└── index.js               # Point d'entrée
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎨 Thème et Design
 
-## Learn More
+- **Couleurs principales** : Rouge (#e74c3c) et bleu (#184678)
+- **Design moderne** : Cartes avec ombres, gradients
+- **Responsive** : Adaptatif sur tous les écrans
+- **Accessibilité** : Navigation intuitive et claire
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🔧 Scripts disponibles
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- `npm start` - Démarre l'application en mode développement
+- `npm run build` - Compile l'application pour la production
+- `npm test` - Lance les tests
+- `npm run eject` - Éjecte la configuration (non recommandé)
 
-### Code Splitting
+## 👥 Équipe de développement
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Développé pour une entreprise de topographie professionnelle.
 
-### Analyzing the Bundle Size
+## 📄 Licence
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Propriétaire - Tous droits réservés
