@@ -3,6 +3,8 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Login from './components/login';
 import Dashboard from './components/Dashboard';
 import PersonnelList from './components/PersonnelList';
+import LeaveManagement from './components/LeaveManagement/LeaveManagement';
+import EquipeList from './components/EquipeManagement/EquipeList';
 import Layout from './components/Layout';
 import './App.css';
 
@@ -19,9 +21,9 @@ function App() {
               <Route path="dashboard" element={<Dashboard />} />
               <Route path="personnel-list" element={<PersonnelList />} />
               <Route path="add-personnel" element={<div className="page-placeholder">Ajouter Personnel (à développer)</div>} />
-              <Route path="leave-management" element={<div className="page-placeholder">Gestion Congés (à développer)</div>} />
-              <Route path="team-list" element={<div className="page-placeholder">Liste des équipes (à développer)</div>} />
-              <Route path="create-team" element={<div className="page-placeholder">Créer Équipe (à développer)</div>} />
+              <Route path="leave-management" element={<LeaveManagement />} />
+              <Route path="team-list" element={<EquipeList />} />
+              <Route path="create-team" element={<EquipeList />} />
               <Route path="mission-list" element={<div className="page-placeholder">Liste des missions (à développer)</div>} />
               <Route path="new-mission" element={<div className="page-placeholder">Nouvelle Mission (à développer)</div>} />
               <Route path="planning" element={<div className="page-placeholder">Planning (à développer)</div>} />

@@ -39,12 +39,7 @@ function Sidebar() {
             <ul className={`dropdown-menu ${openDropdowns.rh ? 'show' : ''}`}>
               <li className="dropdown-item">
                 <Link to="/personnel-list">
-                  Liste Personnel
-                </Link>
-              </li>
-              <li className="dropdown-item">
-                <Link to="/add-personnel">
-                  Ajouter Personnel
+                  Personnels
                 </Link>
               </li>
               <li className="dropdown-item">
